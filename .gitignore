@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+.vs/
+chek*.txt
+buyurtma_raqami.txt
